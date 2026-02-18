@@ -8,7 +8,7 @@ This project performs semantic segmentation of off-road environments using a DIN
 Training:
 - Dataset: Provided Offroad Segmentation Training Dataset
 - Epochs: 10
-- Device: GPU
+- Device: CPU
 - Final Validation IoU: ~0.29
 - Final Test Mean IoU: ~0.22
 
